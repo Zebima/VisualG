@@ -1,0 +1,74 @@
+Algoritmo "Calculadora Simples 1.0"
+// Disciplina   : [Algoritmo e Lógica de Programação]
+// Professor   : Deivid Padilha
+// Descrição   : Calculadora Simples
+// Autor(a)    : Icaro Guilherme Alves Coutinho
+// Data atual  : 17/09/2025
+Var
+   numX, resultado  : real
+
+   operacao, cont : caractere
+
+
+Inicio
+
+   escreval(" ----- CALCULADORA SIMPLES ---- ")
+
+   escreval(" ")
+   
+   repita
+   
+   escreval("Digite o primeiro número: ")
+   leia(resultado)
+
+   escreval("Escolha a operação [ + - * / ]")
+   leia(operacao)
+
+   escreval("DIgite o segundo número: ")
+   leia(numX)
+
+   //escolha operação
+
+   //SOMA
+   se operacao = "+"  entao
+      resultado := resultado + numX
+
+   fimse
+
+   //SUBTRAÇÃO
+   se operacao = "-"  entao
+      resultado := resultado - numX
+
+   fimse
+   
+   //MULTIPLICAÇÃO
+   se operacao = "*"  entao
+      resultado := resultado * numX
+
+   fimse
+   
+   //DIVISÃO
+   se operacao = "/"  entao
+      resultado := resultado / numX
+
+   fimse
+   
+   escreval("O resultado é:")
+   escreval(resultado)
+   
+   escreval(" ")
+   
+   escreval("Dejesa continuar? S|N")
+   leia(cont)
+   
+   se cont = "s" entao
+   
+   limpatela
+
+   senao
+   fimse
+   
+   ate cont = "n"
+   
+
+Fimalgoritmo
